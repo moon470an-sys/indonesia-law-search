@@ -1,9 +1,18 @@
 {
-  "date": "2026-11-19",
-  "generated_at": "2026-11-19T07:46:34",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:47:48",
   "source": "peraturan_bpk",
-  "new_count": 0,
+  "new_count": 1,
   "repealed_count": 0,
-  "new_laws": [],
+  "new_laws": [
+    {
+      "law_type": "Inpres",
+      "law_number": "Nomor 5 Tahun 2026",
+      "title_id": "Instruksi Presiden (Inpres) Nomor 5 Tahun 2026",
+      "year": 2026,
+      "source_url": "https://peraturan.bpk.go.id/Details/359993/inpres-no-5-tahun-2026-pengadaan-dan-pengelolaan-sumber-daya-manusia-dalam-rangk",
+      "status": "berlaku"
+    }
+  ],
   "repealed_laws": []
 }
