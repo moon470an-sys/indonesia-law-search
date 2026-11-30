@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:39:18Z",
+  "generated_at": "2026-11-30T11:46:45Z",
   "date": "2026-11-30",
   "full": false,
   "ministries": {
@@ -41,6 +41,8 @@
     }
   },
   "total_new": 0,
-  "chunk_files": [],
-  "sweep_added": 0
+  "chunk_files": [
+    "data\\pending\\chunks\\kumham_2026-11-30_01.json"
+  ],
+  "sweep_added": 1
 }
