@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:13:39Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-03T23:27:47Z",
+  "date": "2026-12-04",
   "full": false,
   "ministries": {
     "DephubScraper": {
@@ -34,7 +34,10 @@
       "chunk_files": []
     },
     "SetnegScraper": {
-      "error": "setneg API failed after 6 tries: "
+      "ministry_code": "kemensetneg",
+      "yielded": 35,
+      "new_in_db": 0,
+      "chunk_files": []
     }
   },
   "total_new": 0,
