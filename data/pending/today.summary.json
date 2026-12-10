@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:00:03Z",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:01:11Z",
+  "date": "2026-12-11",
   "full": false,
   "ministries": {
     "DephubScraper": {
@@ -14,7 +14,7 @@
       "yielded": 5,
       "new_in_db": 0,
       "chunk_files": [
-        "data\\pending\\chunks\\esdm_2026-12-10_01.json"
+        "data\\pending\\chunks\\esdm_2026-12-11_01.json"
       ]
     },
     "BkpmScraper": {
@@ -40,15 +40,15 @@
       "yielded": 35,
       "new_in_db": 0,
       "chunk_files": [
-        "data\\pending\\chunks\\kemensetneg_2026-12-10_01.json"
+        "data\\pending\\chunks\\kemensetneg_2026-12-11_01.json"
       ]
     }
   },
   "total_new": 0,
   "chunk_files": [
-    "data\\pending\\chunks\\esdm_2026-12-10_01.json",
-    "data\\pending\\chunks\\kemensetneg_2026-12-10_01.json",
-    "data\\pending\\chunks\\kumham_2026-12-10_01.json"
+    "data\\pending\\chunks\\esdm_2026-12-11_01.json",
+    "data\\pending\\chunks\\kemensetneg_2026-12-11_01.json",
+    "data\\pending\\chunks\\kumham_2026-12-11_01.json"
   ],
   "sweep_added": 1
 }
