@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:45:06Z",
+  "generated_at": "2026-12-10T00:00:03Z",
   "date": "2026-12-10",
   "full": false,
   "ministries": {
@@ -47,7 +47,8 @@
   "total_new": 0,
   "chunk_files": [
     "data\\pending\\chunks\\esdm_2026-12-10_01.json",
-    "data\\pending\\chunks\\kemensetneg_2026-12-10_01.json"
+    "data\\pending\\chunks\\kemensetneg_2026-12-10_01.json",
+    "data\\pending\\chunks\\kumham_2026-12-10_01.json"
   ],
-  "sweep_added": 0
+  "sweep_added": 1
 }
