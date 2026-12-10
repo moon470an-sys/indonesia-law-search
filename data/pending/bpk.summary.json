@@ -1,9 +1,18 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T07:46:59",
+  "generated_at": "2026-12-10T09:01:28",
   "source": "peraturan_bpk",
-  "new_count": 0,
+  "new_count": 1,
   "repealed_count": 0,
-  "new_laws": [],
+  "new_laws": [
+    {
+      "law_type": "UU",
+      "law_number": "Nomor 28 Tahun 2026",
+      "title_id": "Undang-undang (UU) Nomor 28 Tahun 2026",
+      "year": 2026,
+      "source_url": "https://peraturan.bpk.go.id/Details/361191/uu-no-28-tahun-2026-satu-data-indonesia",
+      "status": "berlaku"
+    }
+  ],
   "repealed_laws": []
 }
