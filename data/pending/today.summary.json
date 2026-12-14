@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T00:00:02Z",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:45:29Z",
+  "date": "2026-12-15",
   "full": false,
   "ministries": {
     "DephubScraper": {
@@ -11,10 +11,10 @@
     },
     "EsdmScraper": {
       "ministry_code": "esdm",
-      "yielded": 5,
-      "new_in_db": 0,
+      "yielded": 7,
+      "new_in_db": 2,
       "chunk_files": [
-        "data\\pending\\chunks\\esdm_2026-12-14_01.json"
+        "data\\pending\\chunks\\esdm_2026-12-15_01.json"
       ]
     },
     "BkpmScraper": {
@@ -40,15 +40,15 @@
       "yielded": 35,
       "new_in_db": 0,
       "chunk_files": [
-        "data\\pending\\chunks\\kemensetneg_2026-12-14_01.json"
+        "data\\pending\\chunks\\kemensetneg_2026-12-15_01.json"
       ]
     }
   },
-  "total_new": 0,
+  "total_new": 2,
   "chunk_files": [
-    "data\\pending\\chunks\\esdm_2026-12-14_01.json",
-    "data\\pending\\chunks\\kemensetneg_2026-12-14_01.json",
-    "data\\pending\\chunks\\kumham_2026-12-14_01.json"
+    "data\\pending\\chunks\\esdm_2026-12-15_01.json",
+    "data\\pending\\chunks\\kemensetneg_2026-12-15_01.json",
+    "data\\pending\\chunks\\kumham_2026-12-15_01.json"
   ],
   "sweep_added": 1
 }
