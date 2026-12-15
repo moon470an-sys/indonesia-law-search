@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:45:29Z",
+  "generated_at": "2026-12-15T00:00:05Z",
   "date": "2026-12-15",
   "full": false,
   "ministries": {
@@ -11,8 +11,8 @@
     },
     "EsdmScraper": {
       "ministry_code": "esdm",
-      "yielded": 7,
-      "new_in_db": 2,
+      "yielded": 5,
+      "new_in_db": 0,
       "chunk_files": [
         "data\\pending\\chunks\\esdm_2026-12-15_01.json"
       ]
@@ -44,7 +44,7 @@
       ]
     }
   },
-  "total_new": 2,
+  "total_new": 0,
   "chunk_files": [
     "data\\pending\\chunks\\esdm_2026-12-15_01.json",
     "data\\pending\\chunks\\kemensetneg_2026-12-15_01.json",
