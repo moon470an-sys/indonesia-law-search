@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:38:49Z",
+  "generated_at": "2026-12-17T00:00:04Z",
   "date": "2026-12-17",
   "full": false,
   "ministries": {
@@ -36,12 +36,7 @@
       "chunk_files": []
     },
     "SetnegScraper": {
-      "ministry_code": "kemensetneg",
-      "yielded": 0,
-      "new_in_db": 0,
-      "chunk_files": [
-        "data\\pending\\chunks\\kemensetneg_2026-12-17_01.json"
-      ]
+      "error": "setneg API failed after 6 tries: "
     }
   },
   "total_new": 0,
@@ -50,5 +45,5 @@
     "data\\pending\\chunks\\kemensetneg_2026-12-17_01.json",
     "data\\pending\\chunks\\kumham_2026-12-17_01.json"
   ],
-  "sweep_added": 1
+  "sweep_added": 2
 }
