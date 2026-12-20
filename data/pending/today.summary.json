@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:00:04Z",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-20T22:37:56Z",
+  "date": "2026-12-21",
   "full": false,
   "ministries": {
     "DephubScraper": {
@@ -14,7 +14,7 @@
       "yielded": 5,
       "new_in_db": 0,
       "chunk_files": [
-        "data\\pending\\chunks\\esdm_2026-12-18_01.json"
+        "data\\pending\\chunks\\esdm_2026-12-21_01.json"
       ]
     },
     "BkpmScraper": {
@@ -36,19 +36,14 @@
       "chunk_files": []
     },
     "SetnegScraper": {
-      "ministry_code": "kemensetneg",
-      "yielded": 35,
-      "new_in_db": 0,
-      "chunk_files": [
-        "data\\pending\\chunks\\kemensetneg_2026-12-18_01.json"
-      ]
+      "error": "setneg API failed after 6 tries: "
     }
   },
   "total_new": 0,
   "chunk_files": [
-    "data\\pending\\chunks\\esdm_2026-12-18_01.json",
-    "data\\pending\\chunks\\kemensetneg_2026-12-18_01.json",
-    "data\\pending\\chunks\\kumham_2026-12-18_01.json"
+    "data\\pending\\chunks\\esdm_2026-12-21_01.json",
+    "data\\pending\\chunks\\kemensetneg_2026-12-21_01.json",
+    "data\\pending\\chunks\\kumham_2026-12-21_01.json"
   ],
-  "sweep_added": 1
+  "sweep_added": 2
 }
