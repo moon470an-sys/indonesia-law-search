@@ -1,42 +1,9 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T09:01:17",
+  "generated_at": "2026-12-23T22:00:13",
   "source": "peraturan_bpk",
-  "new_count": 4,
+  "new_count": 0,
   "repealed_count": 0,
-  "new_laws": [
-    {
-      "law_type": "UU",
-      "law_number": "Nomor uu-no-26-tahun-2026-anggaran-pendapatan-dan-belanja-negara-tahun-anggaran-2027",
-      "title_id": "Undang-undang (UU) Nomor 26 Tahun 2026",
-      "year": null,
-      "source_url": "https://peraturan.bpk.go.id/Details/361777/uu-no-26-tahun-2026-anggaran-pendapatan-dan-belanja-negara-tahun-anggaran-2027",
-      "status": "berlaku"
-    },
-    {
-      "law_type": "PP",
-      "law_number": "Nomor 34 Tahun 2026",
-      "title_id": "Peraturan Pemerintah (PP) Nomor 34 Tahun 2026",
-      "year": 2026,
-      "source_url": "https://peraturan.bpk.go.id/Details/361779/pp-no-34-tahun-2026-penyelenggaraan-penataan-ruang",
-      "status": "berlaku"
-    },
-    {
-      "law_type": "PP",
-      "law_number": "Nomor 40 Tahun 2026",
-      "title_id": "Peraturan Pemerintah (PP) Nomor 40 Tahun 2026",
-      "year": 2026,
-      "source_url": "https://peraturan.bpk.go.id/Details/361782/pp-no-40-tahun-2026-perubahan-atas-peraturan-pemerintah-nomor-42-tahun-2024-tent",
-      "status": "berlaku"
-    },
-    {
-      "law_type": "PP",
-      "law_number": "Nomor 41 Tahun 2026",
-      "title_id": "Peraturan Pemerintah (PP) Nomor 41 Tahun 2026",
-      "year": 2026,
-      "source_url": "https://peraturan.bpk.go.id/Details/361786/pp-no-41-tahun-2026-perlakuan-perpajakan-atas-transaksi-yang-melibatkan-badan-pe",
-      "status": "berlaku"
-    }
-  ],
+  "new_laws": [],
   "repealed_laws": []
 }
